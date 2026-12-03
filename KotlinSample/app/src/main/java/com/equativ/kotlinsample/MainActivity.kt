@@ -75,11 +75,9 @@ class MainActivity : AppCompatActivity() {
         binding.listView.setOnItemClickListener { _, _, index, _ ->
             when (index) {
                 1 -> BannerActivity::class
-                2 -> BiddingBannerActivity::class
-                3 -> BannerInListActivity::class
-                4 -> InterstitialActivity::class
-                5 -> BiddingInterstitialActivity::class
-                6 -> NativeAdInListActivity::class
+                2 -> BannerInListActivity::class
+                3 -> InterstitialActivity::class
+                4 -> NativeAdInListActivity::class
                 else -> null
             }?.let { activityClass ->
                 val intent = Intent(this, activityClass.java)
